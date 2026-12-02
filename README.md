@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/01HelloClion` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppHelloClion`](https://github.com/YuZhangWang/CppHelloClion) |
-| 配套博客 | [CLion 第一个 C++ 工程](https://yuzhang.wang/project-cpp-hello-clion/) |
+| 配套博客 | [CLion 第一个 C++ 工程](https://yuzhang.wang/204-cpp-hello-clion/) |
 
 ## 目录结构
 
@@ -140,7 +140,7 @@ private:
 
 ## 相关文章
 
-- 博客文章：[CLion 第一个 C++ 工程](https://yuzhang.wang/project-cpp-hello-clion/)
+- 博客文章：[CLion 第一个 C++ 工程](https://yuzhang.wang/204-cpp-hello-clion/)
 - GitHub 仓库：[CppHelloClion](https://github.com/YuZhangWang/CppHelloClion)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
